@@ -1,0 +1,7 @@
+# Binary
+echo_server
+
+# Debug/compiler artifacts
+*.o
+*.out
+*.dSYM/
